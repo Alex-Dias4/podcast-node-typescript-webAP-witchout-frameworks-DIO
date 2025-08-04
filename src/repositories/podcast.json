@@ -1,0 +1,20 @@
+[
+        {
+            "podcastName": "flow",
+            "episode": "CBUM - flow #319",
+            "videoId": "pQSuQmUfS30",
+            "category": ["saude", "bodybuilder"]
+        },
+        {
+            "podcastName": "flow",
+            "episode": "RUBENS BARRICHELLO - flow #339",
+            "videoId": "4KDGTdiOV4I",
+            "category": ["corrida", "esport"]
+        },
+        {
+           "podcastName": "dio",
+            "episode": "Alexandre - DIO #349",
+            "videoId": "3333333",
+            "category": ["programação", "esporte"]
+        }
+    ]
